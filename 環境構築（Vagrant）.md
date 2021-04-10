@@ -17,3 +17,5 @@
 5. Vagrantの起動とssh接続
 * 起動: `vagrant up`
 * ssh接続: `vagrant ssh`
+6. CakePHPインストール
+* `composer create-project --prefer-dist cakephp/app:^3.9 {アプリ名}`
