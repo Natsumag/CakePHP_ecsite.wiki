@@ -12,6 +12,8 @@
 * `config.vm.provision :shell, :path => "provision.sh" //provision.shファイルの設定`
 * `config.vm.network "private_network", ip: "192.168.33.10" //VMのIPアドレスの設定`
 * `config.vm.synced_folder "./", "/vagrant", :mount_options => ["dmode=777", "fmode=777"] //パーミッションの設定`
-4. provision.shファイルの作成（php
+4. provision.shファイルの作成（PHP,MySQL,composer,Apche,共有フォルダの設定）
 * [provision.sh.zip](https://github.com/Natsumag/CakePHP_ecsite/files/6289255/provision.sh.zip)
-
+5. Vagrantの起動とssh接続
+* 起動: `vagrant up`
+* ssh接続: `vagrant ssh`
