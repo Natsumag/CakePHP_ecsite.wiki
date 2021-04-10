@@ -14,3 +14,5 @@
 * `config.vm.synced_folder "./", "/vagrant", :mount_options => ["dmode=777", "fmode=777"] //パーミッションの設定`
 4. provision.shファイルの作成
 * `vim provision.sh`
+* [provision.sh.zip](https://github.com/Natsumag/CakePHP_ecsite/files/6289255/provision.sh.zip)
+
